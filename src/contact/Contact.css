@@ -7,6 +7,7 @@
     text-align: left;
     font-weight: bold;
     font-size: 18px;
+    
 
 }
 
@@ -15,7 +16,20 @@
 }
 
 .contact_background{
-    background: rgba(255, 255, 255, 0.355);
+    background: rgba(255, 255, 255, 0.57);
     padding: 5px;
     border-radius: 15px;
 }
+
+ @media (max-width: 810px){
+    .contact h2{
+        color: white;
+    }
+ }
+
+ @media (max-width: 640px){
+.contact p{
+    font-size: 14px;
+}
+
+ }

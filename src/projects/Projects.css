@@ -1,9 +1,11 @@
 .projects {
-    background: rgba(0, 229, 255, 0.129);
+    /* background: rgba(0, 229, 255, 0.129); */
+    background-color: rgba(128, 128, 128, 0.264);
     /* margin-top: 50px; */
-    padding-bottom: 50px;
+    padding-bottom: 20px;
     padding-top: 40px;
     /* display: flex; */
+    color: white;
     
 }
 
@@ -37,7 +39,7 @@
 .project-element-blocks{
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-around;
+    justify-content: space-evenly;
 }
 
 .presentation {
@@ -47,13 +49,24 @@
     background-color: beige;
     border-radius: 15px;
     margin-bottom: 20px;
-    padding: 10px;
+    padding: 25px;
     font-size: 18px;
     font-weight: bold;
     
+}
+
+.presentation img{
+    width: 200px;
+    height: 200px;
 }
 
 .presentation a{
     text-decoration: none;
 }
 
+@media (max-width: 440px){
+    .presentation{
+        padding: 0;
+        padding-bottom: 10px;
+    }
+}

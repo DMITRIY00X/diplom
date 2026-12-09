@@ -9,11 +9,14 @@ body {
   background-size: cover;
   background-position: center; */
   background-color: rgb(26, 51, 90);
-  
+  min-width: 360px;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+
+
 

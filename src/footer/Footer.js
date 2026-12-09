@@ -1,4 +1,8 @@
 import "./Footer.css";
+import vk from "./iconVk.png";
+import telegram from "./telegram.png";
+import whatsapp from "./whatsapp.png";
+import youtube from "./YouTube.png";
 function Footer() {
     return (
         <div className="footer">
@@ -8,13 +12,13 @@ function Footer() {
             </div>
             <div className="footer-icons">
                 <div className="footer-iconsBlock">
-                    <div className="footer-vk"></div>
-                    <div className="footer-whatsapp"></div>
+                    <div><a href="https://vk.ru/" target="_blank"><img src={vk} alt="vk" /></a></div>
+                    <div><a href="https://web.whatsapp.com/" target="_blank"><img src={whatsapp} alt="whatsapp" /></a></div>
                 </div>
 
                 <div className="footer-iconsBlock2">
-                    <div className="footer-telegram"></div>
-                    <div className="footer-youtube"></div>
+                    <div><a href="https://web.telegram.org/" target="_blank"><img src={telegram} alt="telegram" /></a></div>
+                    <div><a href="https://www.youtube.com/" target="_blank"><img src={youtube} alt="youtube" /></a></div>
                 </div>
 
             </div>

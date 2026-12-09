@@ -5,8 +5,8 @@
     display: flex;
     /* justify-content: space-between; */
     max-width: 1140px;
-    margin: 0 auto;
     max-width: 900px;
+    margin: 0 auto;
     border-radius: 15px;
     padding-bottom: 50px;
     margin-bottom: 40px;
@@ -15,7 +15,8 @@
     color: rgb(61, 3, 73);
     font-weight: bold;
 }
-.main-header{
+
+.main-header {
     /* background-image: url(office.png); */
     background-size: cover;
     max-width: 70%;
@@ -24,7 +25,7 @@
     border-radius: 15px;
 }
 
-.main-header img{
+.main-header img {
     border-radius: 15px;
     box-shadow: 2px 2px 4px rgba(61, 105, 16, 0.5);
 }
@@ -79,33 +80,66 @@
     display: none;
 }
 
-.main-header p{
+.main-header p {
     font-size: larger;
 }
 
-.main-aboutMe{
+.main-aboutMe {
     padding-left: 10px;
     /* border: 1px solid; */
-    margin-left: 10px;
-    
+    margin-left: 20px;
 }
 
-.main-aboutMe h3{
+
+.main-aboutMe h3 {
     font-size: 14px;
 }
 
-.main-aboutMe h2{
+.main-aboutMe h2 {
     text-align: left;
+    margin: 0;
 }
 
-.main-aboutMe p{
+.main-aboutMe p {
     font-size: 12px;
 }
 
-.main-btn{
+.main-btn {
     padding: 10px;
     background-color: black;
     color: white;
     border-radius: 15px;
     width: 100%;
+    text-decoration: none;
+}
+
+.main-aboutMe--text {}
+
+.main-aboutMe--link {
+    margin-top: 50px;
+}
+
+
+
+@media (max-width: 950px) {
+    .name-text {
+        margin-left: 30px;
+    }
+
+    .main-header img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 640px){
+    .main{
+        display: block;
+    }
+    .main-aboutMe{
+        margin-left: 0;
+    }
+
+    .main-header{
+        padding-bottom: 30px;
+    }
 }

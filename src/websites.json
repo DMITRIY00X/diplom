@@ -1,0 +1,42 @@
+{
+  "webSiteList": [
+    {
+      "name": "Моя коллекция фотографий",
+      "year": "Страница создана в 2026 году",
+      "photo": "https://i.pinimg.com/236x/68/b1/4d/68b14dd3e572016f24959c2071471a5d.jpg",
+      "link": "https://DMITRIY00X.github.io/photo",
+      "id": "1"
+    },
+    {
+      "name": "Опросник",
+      "year": "Игра создана в 2026 году",
+      "photo": "https://cdn-main.infourok.ru/is00/0001/003298eb-ea59bb39-213x213.png",
+      "link": "https://DMITRIY00X.github.io/questionnaire",
+      "id": "2"
+    },
+    {
+      "name": "Фильмы и сериалы",
+      "year": "Сайт создан в 2026 году",
+      "photo": "https://avatars.yandex.net/get-music-content/41288/c4e556b9.a.3274672-1/300x300",
+      "link": "https://dmitriy00x.github.io/hometask6/",
+      "id": "3"
+    },
+    {
+      "name": "Food",
+      "year": "Сайт создан в 2025 году",
+      "photo": "https://i.pinimg.com/236x/f0/69/81/f06981bc38ccf93d985702cbdf7de816.jpg?nii=t",
+      "link": "https://DMITRIY00X.github.io/food2",
+      "id": "4"
+    },
+    {
+      "name": "Детские игрушки",
+      "year": "Сайт создан в 2026 году",
+      "photo": "https://dmitriy00x.github.io/toys/images/toys_3.jpg",
+      "link": "https://DMITRIY00X.github.io/toys",
+      "id": "5"
+    }
+
+
+    
+  ]
+}

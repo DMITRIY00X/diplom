@@ -1,0 +1,34 @@
+{
+  "gamesList": [
+    {
+      "name": "Змейка",
+      "photo": "https://zagorskaya.info/wp-content/uploads/2019/01/a6427fb30585c0238b62b85309329928-e1546554586378.png",
+      "year": "Игра создана в 2026 году",
+      "link": "https://dmitriy00x.github.io/Snake/snake.html",
+      "id": "1"
+      
+    },
+    {
+      "name": "Тетрис",
+      "year": "Игра создана в 2026 году",
+      "photo": "https://trashbox.ru/apk_icons/topic_210338_256.png?1780527870",
+      "link": "https://dmitriy00x.github.io/tetris/tetris2.html",
+      "id": "2"
+    },
+    {
+      "name": "Игра поймай квадрат",
+      "year": "Страница создана в 2026 году",
+      "photo": "https://i.pinimg.com/236x/da/c8/96/dac8965a410040dab29cb5318bdec30d.jpg?nii=t",
+      "link": "https://dmitriy00x.github.io/gameSpeed/hometask_js_34.html",
+      "id": "3"
+    },
+    {
+      "name": "Крестики нолики",
+      "year": "Страница создана в 2026 году",
+      "photo": "https://lh5.ggpht.com/N4u5KKkzajx4-vASHUS9rt4t5JcNIrJtJ6H8ZL_YsTXkyLF5kXG6ONqs9gLUMMQInzE=w300",
+      "link": "https://dmitriy00x.github.io/gameCross/gameCross.html",
+      "id": "4"
+    }
+    
+  ]
+}

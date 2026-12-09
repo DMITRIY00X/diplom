@@ -1,7 +1,7 @@
 
 import "./Projects.css";
 import "./appicon.png";
-import { Link } from "react-router-dom";
+// import { Link } from "react-router-dom";
 
 
 function Projects(props) {
@@ -12,17 +12,19 @@ function Projects(props) {
             <div className="project-blocks">
                 <div className="project-element-blocks" >
                     {
-                        Object.keys(elem).map(el => {
+                        Object.keys(elem).map((el, id) => {
                             return (
-                                <div className="presentation">
-                                    <Link to={elem[el].link}>
-                                        <div className="name">
-                                            {elem[el].name} {elem[el].type}
+                                <div className="presentation" key={id} >
+                                    <a href={elem[el].link} target="_blank">
+                                        <div className="name" >
+                                            <div style={{marginBottom: "10px"}}>
+                                               {elem[el].name} 
+                                            </div>
                                             <div>
                                                 <img src={elem[el].photo} alt="" />
                                             </div>
                                         </div>
-                                    </Link>
+                                    </a>
                                 </div>
                             )
                         })

@@ -1,14 +1,11 @@
-import Header from '../header/Header';
 import './App.css';
-import Main from '../main/Main';
-import Name from '../name/Name';
-import Footer from '../footer/Footer';
-import Projects from '../projects/Projects';
-import Site from '../site/Site';
-import Slider from '../slider/Slider';
-import Skills from '../skills/Skills';
-import AboutProjects from '../aboutProjects/AboutProjects';
-import Contact from '../contact/Contact';
+import { Routes, Route } from 'react-router-dom';
+import Layout from '../layout/Layout';
+import DescriptionPage from '../pages/DescriptionPage';
+import SitePage from '../pages/SitePage';
+import GamesPage from '../pages/GamesPage';
+import MainPage from '../pages/MainPage';
+import AboutMe from '../pages/AboutMe';
 
 
 // import { Routes, Route } from 'react-router-dom';
@@ -21,19 +18,27 @@ import Contact from '../contact/Contact';
 
 
 function App(props) {
-  let { elem, dif } = props;
+  let { elem, games, websites } = props;
   return (
     <div className="App">
-      <Header />
+
+      <Routes>
+        <Route path="/" element={<Layout />}>
+          <Route path="/" element={<MainPage elem={elem} />} />
+          <Route path="/games" element={<GamesPage games={games} />} />
+          <Route path="/site" element={<SitePage websites={websites} />} />
+          <Route path="/description" element={<DescriptionPage />} />
+          <Route path='/info' element={<AboutMe />} />
+        </Route>
+      </Routes>
+      {/* <Header />
       <Name />
       <Main />
-      <Skills/>
       <Projects elem={elem} />
-      <AboutProjects/>
-      <Slider/>
-      <Contact/>
+      <AboutProjects />
+      <Contact />
       <Site />
-      <Footer />
+      <Footer /> */}
     </div>
   );
 }

@@ -1,18 +1,76 @@
 .aboutProjects {
-    background-color: aliceblue;
+    background-color: rgba(26, 15, 2, 0.162);
+    padding-top: 20px;
+}
+
+
+.mini-projects {
+    background: rgba(12, 12, 13, 0.242);
+    padding-top: 20px;
+    box-sizing: border-box;
+    padding-bottom: 20px;
+
+}
+
+.aboutProjects h2{
+    cursor: pointer;
+}
+
+.closed {
+    max-height: 0;
+    opacity: 0;
+}
+
+.open {
+    opacity: 1;
+}
+
+.mini-projects a {
+    text-decoration: none;
+    /* background: rgba(52, 57, 207, 0.914); */
+    background-color: rgba(35, 37, 36, 0.168);
+    color: white;
     padding-top: 20px;
     padding-bottom: 20px;
+    display: block;
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    border-radius: 15px;
+    font-size: 20px;
+}
+
+.mini-projects a:hover {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    transition: box-shadow 0.3s;
+}
+
+.mini-projects ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.mini-projects li {
+    margin-bottom: 10px;
+
 
 }
 
 .aboutProjects-elements {
     border: 1px solid blue;
     border-radius: 15px;
-    max-width: 800px;
-    margin: 10px auto;
+    /* max-width: 800px; */
+    margin: 0px auto;
+    margin-left: 10px;
+    margin-right: 10px;
     padding: 10px;
     background: rgba(255, 255, 255, 0.584);
     box-shadow: 2px 2px 4px rgba(61, 105, 16, 0.5);
     text-align: left;
 
+}
+
+.aboutProjects-elements ul{
+    list-style: decimal;
 }

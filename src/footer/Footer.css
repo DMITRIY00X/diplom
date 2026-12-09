@@ -2,7 +2,9 @@
     background: rgba(0, 0, 0, 0.339);
     color: white;
     padding: 20px;
-    
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+
 }
 
 .footer-contacts {
@@ -37,6 +39,7 @@
 .footer-iconsBlock {
     display: flex;
 }
+
 .footer-iconsBlock2 {
     display: flex;
 }
@@ -45,4 +48,23 @@
     width: 32px;
     height: 32px;
     background: url(YouTube.png);
+}
+
+@media (max-width: 440px) {
+    .footer-contacts {
+        display: block;
+    }
+
+    .footer-icons {
+        display: block;
+    }
+
+    .footer-icons img {
+        margin: 5px;
+    }
+
+    .footer-iconsBlock,
+    .footer-iconsBlock2 {
+        justify-content: center;
+    }
 }
